@@ -31,7 +31,7 @@ export default function AboutSection() {
         <div className="about-container">
             <div className="about-image">
             <Image
-                src="/images/vehicles/alphard-bali.jpg"
+                src="/images/vehicles/alphard/alphard-bali.jpg"
                 alt="Private Bali Transport vehicle"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

@@ -8,7 +8,7 @@ const services = [
         title: "Private Charter",
         description:
         "Rent a private vehicle with a professional driver by the hour or full day, with a flexible itinerary to explore Bali at your own pace.",
-        image: "/images/vehicles/alphard-gwk.jpg",
+        image: "/images/vehicles/alphard/alphard-gwk.jpg",
         imageAlt: "Private luxury vehicle for charter service in Bali",
         icon: Clock3,
         link: "#vehicles",
@@ -18,7 +18,7 @@ const services = [
         title: "Airport Transfer",
         description:
         "Enjoy convenient and punctual airport pickup and drop-off with a comfortable private vehicle and professional local driver.",
-        image: "/images/vehicles/hiace-airport.jpg",
+        image: "/images/vehicles/hiace/hiace-airport.jpg",
         imageAlt: "Private Toyota Hiace transportation in Bali",
         icon: PlaneTakeoff,
         link: "#contact",
