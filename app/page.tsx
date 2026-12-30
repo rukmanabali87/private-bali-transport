@@ -1,6 +1,8 @@
 import Link from "next/link";
 
 import VehicleSection from "@/components/home/VehicleSection";
+import ServicesSection from "@/components/home/ServicesSection";
+import AboutSection from "@/components/home/AboutSection";
 
 export default function Home() {
   return (
@@ -47,6 +49,10 @@ export default function Home() {
       </section>
 
       <VehicleSection />
+
+      <ServicesSection />
+
+      <AboutSection />
     </main>
   );
 }
